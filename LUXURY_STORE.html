@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog obuwia, akcesoriów audio i perfum. Sprzedaż detaliczna i hurtowa.">
+  <title>LUXURY STORE — Katalog</title>
+  <style>
+    :root{--bg:#090909;--panel:#151515;--gold:#d8b46a;--muted:#b9b3a7;--white:#f8f5ee}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+    header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #342a19}
+    .logo{font-family:Georgia,serif;color:var(--gold);font-size:25px;letter-spacing:4px;font-weight:bold}
+    nav a{color:var(--white);text-decoration:none;margin-left:20px;font-size:14px}
+    .hero{padding:82px 7% 76px;text-align:center;background:radial-gradient(ellipse at top,#382b17 0%,#15110b 35%,#090909 72%)}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+    h1{font:clamp(38px,7vw,72px)/1.05 Georgia,serif;margin:18px 0;color:var(--white)}
+    h1 span{color:var(--gold)} .hero p{color:var(--muted);max-width:620px;margin:0 auto 28px;line-height:1.7}
+    .btn{display:inline-block;background:linear-gradient(135deg,#f0d99c,#b88b3e);color:#17120a;padding:14px 24px;border-radius:4px;text-decoration:none;font-weight:bold}
+    .section{padding:58px 7%}.section h2{text-align:center;font:34px Georgia,serif;margin:0 0 12px}
+    .sub{text-align:center;color:var(--muted);margin:0 0 32px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .card{background:var(--panel);border:1px solid #302719;border-radius:10px;overflow:hidden}
+    .visual{height:180px;display:grid;place-items:center;background:linear-gradient(145deg,#282117,#0d0d0d);font-size:58px}
+    .content{padding:20px}.content h3{margin:0 0 8px;color:var(--gold);font:23px Georgia,serif}
+    .content p{color:var(--muted);font-size:14px;line-height:1.55;min-height:44px}
+    .price{font-weight:bold;margin:16px 0;color:var(--white)}
+    .small{font-size:12px;color:var(--muted)}
+    .info{background:#12100c;border-top:1px solid #342a19;border-bottom:1px solid #342a19;text-align:center;padding:38px 7%}
+    .info h2{color:var(--gold);font:30px Georgia,serif}.info p{color:var(--muted);line-height:1.7}
+    footer{text-align:center;padding:28px 7%;color:#8f887b;font-size:12px}
+    @media(max-width:720px){header{display:block;text-align:center}nav{margin-top:16px}nav a{margin:0 8px}.grid{grid-template-columns:1fr}.hero{padding:62px 7%}.visual{height:155px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LUXURY STORE</div>
+    <nav><a href="#oferta">Oferta</a><a href="#hurt">Hurt</a><a href="#kontakt">Kontakt</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Katalog produktów</div>
+      <h1>Znajdź coś <span>dla siebie.</span></h1>
+      <p>Obuwie, akcesoria audio i perfumy w jednym miejscu. Sprawdź dostępność, poznaj szczegóły i zapytaj o aktualną cenę.</p>
+      <a class="btn" href="#oferta">ZOBACZ OFERTĘ</a>
+    </section>
+
+    <section class="section" id="oferta">
+      <h2>Nasza oferta</h2>
+      <p class="sub">Wybierz kategorię i napisz, czego szukasz.</p>
+      <div class="grid">
+        <article class="card"><div class="visual">👟</div><div class="content">
+          <h3>Obuwie</h3><p>Nike, UGG, Adidas, NewBalance, Jordan 1, Salomon. Zapytaj o dostępne warianty Cena w zależności od modelu.</p>
+          <div class="price">Cena: Zapytaj o model obuwia cene ustalimy!</div><div class="small">Podaj model i rozmiar w wiadomości.</div>
+        </div></article>
+        <article class="card"><div class="visual">🎧</div><div class="content">
+          <h3>Akcesoria audio</h3><p>Słuchawki i akcesoria. Szczegóły produktu potwierdzamy przed zakupem.</p>
+          <div class="price">AirPods 3 Pro, AirPods 5, AirPods PRO MAX </div><div class="small">Cena w zależności od modelu słuchawek.</div>
+        </div></article>
+        <article class="card"><div class="visual">🌸</div><div class="content">
+          <h3>Perfumy</h3><p>Zapachy na różne okazje. Poproś o listę aktualnie dostępnych produktów.</p>
+          <div class="price">Cena: 230Zł</div><div class="small">Dostępne pojemności i warianty do potwierdzenia.</div>
+        </div></article>
+      </div>
+    </section>
+
+    <section class="info" id="hurt">
+      <h2>Zakupy detaliczne i hurtowe</h2>
+      <p>Interesuje Cię większa ilość? Napisz, jakich produktów szukasz i w jakiej liczbie.<br>
+      Przed złożeniem zamówienia potwierdzimy cenę, dostępność, opis produktu i przewidywany termin realizacji.</p>
+    </section>
+
+    <section class="section" id="kontakt" style="text-align:center">
+      <h2>Masz pytania?</h2>
+      <p class="sub">Napisz do nas w wiadomości prywatnej, aby sprawdzić ofertę.</p>
+      <!-- WSTAW SWÓJ LINK DO PROFILU: zamień https://instagram.com/ na właściwy adres -->
+      <a class="btn" href="https://www.instagram.com/a__ogorzalek/" target="_blank" rel="noopener">PISZ TERAZ NA DM</a>
+    </section>
+  </main>
+
+  <footer>© 2026 GOLDEN DROP · Katalog informacyjny</footer>
+</body>
+</html>
